@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.20.1](https://github.com/promhippie/jenkins_exporter/compare/v2.20.0...v2.20.1) (2026-11-30)
+
+### Bugfixes
+
+* **build:** pass GOARM for arm/v6 and arm/v7 docker builds ([c194a64](https://github.com/promhippie/jenkins_exporter/commit/c194a640c8fb76526399fd59026e60abfc908bd5))
+
 ## [2.20.0](https://github.com/promhippie/jenkins_exporter/compare/v2.19.4...v2.20.0) (2026-11-23)
 
 ### Features
