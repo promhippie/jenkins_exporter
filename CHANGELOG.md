@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.21.0](https://github.com/promhippie/jenkins_exporter/compare/v2.20.1...v2.21.0) (2026-12-07)
+
+### Features
+
+* **minor:** update alpine docker tag to v3.25 ([60e8f87](https://github.com/promhippie/jenkins_exporter/commit/60e8f877cee024f14d207def8b153208e5efdd6c))
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 6944791 ([#406](https://github.com/promhippie/jenkins_exporter/issues/406)) ([13a9b63](https://github.com/promhippie/jenkins_exporter/commit/13a9b63cc9bb0d968aaf5c62e5359a6be9bcb24d))
+
 ## [2.20.1](https://github.com/promhippie/jenkins_exporter/compare/v2.20.0...v2.20.1) (2026-11-30)
 
 ### Bugfixes
