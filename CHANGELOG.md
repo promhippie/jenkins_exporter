@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.22.0](https://github.com/promhippie/jenkins_exporter/compare/v2.21.0...v2.22.0) (2026-12-15)
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.15.0 ([#421](https://github.com/promhippie/jenkins_exporter/issues/421)) ([b6dee80](https://github.com/promhippie/jenkins_exporter/commit/b6dee803cd2614859b4ba34831a34b12ddfa794c))
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d ([#419](https://github.com/promhippie/jenkins_exporter/issues/419)) ([4a1233b](https://github.com/promhippie/jenkins_exporter/commit/4a1233b22579cb87f1a2fc3c76029b6dd4a80cfa))
+* **patch:** update golang docker tag to v1.27.5 ([#413](https://github.com/promhippie/jenkins_exporter/issues/413)) ([06b6d6d](https://github.com/promhippie/jenkins_exporter/commit/06b6d6d9634cf804ccd113f1e73e62c27f4aec6c))
+* **patch:** update module github.com/urfave/cli/v3 to v3.15.1 ([#423](https://github.com/promhippie/jenkins_exporter/issues/423)) ([dbc01c7](https://github.com/promhippie/jenkins_exporter/commit/dbc01c7acc89fe65c3ad0d789ce7de7889dba3ba))
+* **patch:** update module github.com/urfave/cli/v3 to v3.15.2 ([#424](https://github.com/promhippie/jenkins_exporter/issues/424)) ([bc3ce1a](https://github.com/promhippie/jenkins_exporter/commit/bc3ce1a00385d2b4d697497d8d6fd6295bb7c3b7))
+
 ## [2.21.0](https://github.com/promhippie/jenkins_exporter/compare/v2.20.1...v2.21.0) (2026-12-07)
 
 ### Features
