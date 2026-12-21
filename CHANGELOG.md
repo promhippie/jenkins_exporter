@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.23.0](https://github.com/promhippie/jenkins_exporter/compare/v2.22.0...v2.23.0) (2026-12-21)
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.16.0 ([#433](https://github.com/promhippie/jenkins_exporter/issues/433)) ([f0ea038](https://github.com/promhippie/jenkins_exporter/commit/f0ea03834fc253ce935d8a4729c0f81ea4e8e516))
+
+### Bugfixes
+
+* **deps:** update docker digests ([#427](https://github.com/promhippie/jenkins_exporter/issues/427)) ([63eb91b](https://github.com/promhippie/jenkins_exporter/commit/63eb91b36daa3712da6ba37b0640b32f40cb821a))
+* **deps:** update golang:1.27.5-alpine docker digest to 5f45016 ([#428](https://github.com/promhippie/jenkins_exporter/issues/428)) ([3754a40](https://github.com/promhippie/jenkins_exporter/commit/3754a40f2432d28a19a2d5a93b8955308af613dd))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#430](https://github.com/promhippie/jenkins_exporter/issues/430)) ([5ddd85f](https://github.com/promhippie/jenkins_exporter/commit/5ddd85f015e637f8ba16619f4f85912a7273e0c4))
+
 ## [2.22.0](https://github.com/promhippie/jenkins_exporter/compare/v2.21.0...v2.22.0) (2026-12-15)
 
 ### Features
