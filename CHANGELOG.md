@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.24.0](https://github.com/promhippie/jenkins_exporter/compare/v2.23.0...v2.24.0) (2026-12-28)
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.17.0 ([#443](https://github.com/promhippie/jenkins_exporter/issues/443)) ([59f4760](https://github.com/promhippie/jenkins_exporter/commit/59f4760b5844dd6f6c5dbff365c2ba4ff757ea3b))
+
+### Bugfixes
+
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.1 ([#436](https://github.com/promhippie/jenkins_exporter/issues/436)) ([417be71](https://github.com/promhippie/jenkins_exporter/commit/417be7105b4bf75acb10a5d17ced154010c2a6a8))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.2 ([#440](https://github.com/promhippie/jenkins_exporter/issues/440)) ([8f4a187](https://github.com/promhippie/jenkins_exporter/commit/8f4a187328e9a38cb6a43c5d81b8ddda354a1f79))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.3 ([#442](https://github.com/promhippie/jenkins_exporter/issues/442)) ([bd13bca](https://github.com/promhippie/jenkins_exporter/commit/bd13bca9fee74d3b640f0f1dc68a3bcf9d0fbe45))
+* **patch:** update module github.com/urfave/cli/v3 to v3.17.1 ([#445](https://github.com/promhippie/jenkins_exporter/issues/445)) ([b188f3f](https://github.com/promhippie/jenkins_exporter/commit/b188f3fc0f5d7b2d9c22aa8925f674eb1a1f47a8))
+
 ## [2.23.0](https://github.com/promhippie/jenkins_exporter/compare/v2.22.0...v2.23.0) (2026-12-21)
 
 ### Features
